@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+
+}
+p{
+    font-size: 16px;
+      font-weight: 800;
+
+}
+a{
+      font-size: large;
+      font-size: 25px;
+      font-weight: bold;
+
+}
+.all{
+    background-color:  hsl(47, 88%, 63%);
+    height: 100vh;
+    display: flex;
+    justify-items: center;
+}
+
+.row{
+display: flex;
+flex-direction: column;
+
+text-align: left;
+margin: auto;
+background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 20%;
+  gap: 20px;
+  box-shadow: 8px 8px 0px 0px #000000;
+
+}
+.photo img {
+width: 100%;
+    margin: auto;
+      border-radius: 10px;
+
+}
+
+
+.learning span {
+        background-color:  hsl(47, 88%, 63%);
+        display: inline-block;
+        padding: 6px;  
+  border-radius: 8px;
+  font-weight: 800;
+  margin-bottom: 10px;
+
+}
+
+.par{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.par a{
+ text-decoration: none;
+ color: black;
+   font-family: Arial, Helvetica, sans-serif; 
+     font-weight: bold; 
+       font-size: 1.4rem; 
+}
+.par p{
+    color:  hsl(0, 0%, 42%);
+}
+
+.fot{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.fot img{
+    width: 10%; 
+}
+.par a:hover{
+    color:  hsl(47, 95%, 53%);
+}
